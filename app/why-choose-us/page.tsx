@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { WhyChooseUs } from '@/components/site/why-choose-us'
 
 export const metadata: Metadata = {
-  title: 'Why Choose Us',
+  title: 'Why Narendar Home Tuitions | Bollaram',
   description:
-    'Discover why parents in Bollaram trust Narendar Home Tuitions — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
+    'See how Narendar Home Tuitions approaches tutor enquiries, one-to-one learning, local availability and clear conversations with families.'
 }
 
 export default function WhyChooseUsPage() {
@@ -14,8 +14,8 @@ export default function WhyChooseUsPage() {
     <PageShell>
       <PageHero
         eyebrow="Why Choose Us"
-        title="Why parents trust Narendar Home Tuitions Bollaram"
-        description="We combine great tutors with a proven learning system designed to deliver real, measurable results."
+        title="A practical way to find a tutor"
+        description="We focus on listening first: what the student is learning, where support is needed and what arrangements suit the family."
         breadcrumbItems={[{ label: 'Why Choose Us' }]}
       />
       <WhyChooseUs />

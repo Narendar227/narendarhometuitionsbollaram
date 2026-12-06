@@ -31,10 +31,10 @@ export function Areas({ isHomepage = true }: { isHomepage?: boolean }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Service Zones"
-          title={isHomepage ? 'Home tuition around Bollaram' : 'Bollaram service zones'}
+          title={isHomepage ? 'Local home tuition, close to home' : 'Areas we serve around Bollaram'}
           description={isHomepage
-            ? 'Explore home tuition enquiries in Bollaram and nearby North West Hyderabad neighborhoods. Choose your locality and share the student’s class, subjects and preferred schedule.'
-            : 'Our Bollaram service area includes Miyapur, Mallampet, Ameenpur, Beeramguda and nearby neighborhoods. Contact us to confirm tutor availability for your address.'
+            ? 'Based in Bollaram, Narendar Home Tuitions welcomes enquiries from nearby communities. Choose your locality and tell us the class, subjects and timing you’re looking for.'
+            : 'Looking for a tutor in Bollaram or a neighboring area? Send us your locality and tuition needs, and we’ll confirm whether a suitable tutor is available.'
           }
           className="mx-auto"
         />
@@ -60,7 +60,7 @@ export function Areas({ isHomepage = true }: { isHomepage?: boolean }) {
               render={<Link href="/services-zones" />}
               className="h-12 gap-2 rounded-full bg-brand px-8 text-base font-semibold text-brand-foreground shadow-lg shadow-brand/20 hover:bg-brand/90"
             >
-              Explore More Service Zones
+              See all nearby areas
               <ArrowRight className="size-5" />
             </Button>
           </ScrollReveal>

@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { About } from '@/components/site/about'
 
 export const metadata: Metadata = {
-  title: 'About Us',
+  title: 'About Narendar Home Tuitions | Bollaram',
   description:
-    'Learn about Narendar Home Tuitions Bollaram — a trusted home tuition service in Hyderabad connecting families with experienced, verified tutors.',
+    'Meet Narendar Home Tuitions, a local Bollaram service helping families explore one-to-one home tuition options for school subjects and study goals.',
 }
 
 export default function AboutPage() {
@@ -14,8 +14,8 @@ export default function AboutPage() {
     <PageShell>
       <PageHero
         eyebrow="About"
-        title="About Narendar Home Tuitions Bollaram"
-        description="Dedicated to helping every student reach their full academic potential with experienced, verified home tutors."
+        title="A local approach to learning at home"
+        description="Narendar Home Tuitions helps families in Bollaram find home tuition options shaped around a student’s subjects, class and learning priorities."
         breadcrumbItems={[{ label: 'About Us' }]}
       />
       <About />

@@ -3,9 +3,9 @@ import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const TESTIMONIALS = [
-  { name: 'Parent testimonial', role: 'Add verified parent feedback', quote: 'Share a verified parent experience here after receiving permission to publish it.', initials: 'PT' },
-  { name: 'Student testimonial', role: 'Add verified student feedback', quote: 'Share a verified student learning story here after receiving permission to publish it.', initials: 'ST' },
-  { name: 'Tutor testimonial', role: 'Add verified tutor feedback', quote: 'Share a verified tutor experience here after receiving permission to publish it.', initials: 'TT' },
+  { name: 'For parents', role: 'Family experiences', quote: 'A place for families to share what they looked for when arranging one-to-one home tuition. Stories will be published only with permission.', initials: 'FP' },
+  { name: 'For students', role: 'Learning experiences', quote: 'A space for learners to talk about the subjects and study habits they are building. Student stories will be shared with appropriate consent.', initials: 'FS' },
+  { name: 'For tutors', role: 'Teaching experiences', quote: 'Tutors can share what makes a local teaching arrangement work for them. Contributions will appear here after they are reviewed and approved.', initials: 'FT' },
 ]
 
 export function Testimonials() {

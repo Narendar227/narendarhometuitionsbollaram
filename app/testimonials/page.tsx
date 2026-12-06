@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { Testimonials } from '@/components/site/testimonials'
 
 export const metadata: Metadata = {
-  title: 'Testimonials',
+  title: 'Family and Tutor Feedback | Narendar Home Tuitions',
   description:
-    'Read real feedback from families whose children learn with Narendar Home Tuitions Bollaram.',
+    'Explore feedback shared by the Narendar Home Tuitions community in Bollaram, with stories published only when contributors give permission.',
 }
 
 export default function TestimonialsPage() {
@@ -14,8 +14,8 @@ export default function TestimonialsPage() {
     <PageShell>
       <PageHero
         eyebrow="Testimonials"
-        title="What parents say about us"
-        description="Real feedback from families whose children learn with Narendar Home Tuitions Bollaram."
+        title="Experiences from our learning community"
+        description="We value the perspectives of parents, students and tutors. Shared stories belong here once contributors choose to provide them."
         breadcrumbItems={[{ label: 'Testimonials' }]}
       />
       <Testimonials />

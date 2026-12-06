@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { Faq } from '@/components/site/faq'
 
 export const metadata: Metadata = {
-  title: 'FAQ',
+  title: 'Home Tuition FAQs | Narendar Home Tuitions',
   description:
-    'Frequently asked questions about our home tuition services, tutors, boards, timings and fees.',
+    'Find practical answers about tutor enquiries, subjects, service areas, scheduling and fees for home tuition in Bollaram.'
 }
 
 export default function FaqPage() {
@@ -14,8 +14,8 @@ export default function FaqPage() {
     <PageShell>
       <PageHero
         eyebrow="FAQ"
-        title="Frequently asked questions"
-        description="Everything you need to know about our home tuition services."
+        title="Questions before you get started?"
+        description="Here are answers to common questions families ask when looking for a private home tutor."
         breadcrumbItems={[{ label: 'FAQ' }]}
       />
       <Faq />

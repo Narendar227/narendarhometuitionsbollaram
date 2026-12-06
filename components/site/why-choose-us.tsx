@@ -14,43 +14,43 @@ import { SectionHeading } from './section-heading'
 const FEATURES = [
   {
     icon: Award,
-    title: 'Certified Expert Tutors',
-    desc: 'Highly qualified educators with years of experience delivering proven academic results.',
+    title: 'A considered tutor match',
+    desc: 'We begin with the student’s class, subjects and goals, then discuss tutor options that fit the request.',
   },
   {
     icon: BadgeCheck,
-    title: 'Thoroughly Verified',
-    desc: 'Complete background verification and credibility checks on all tutors for your child&apos;s safety.',
+    title: 'Clear tutor information',
+    desc: 'Ask us about a tutor’s subject experience and the information available before making a decision.',
   },
   {
     icon: UserRound,
-    title: 'Exclusive One-to-One',
-    desc: 'Complete undivided attention with teaching methods customized to your child&apos;s learning style.',
+    title: 'Individual attention',
+    desc: 'One-to-one lessons give students space to ask questions and work through topics at their own pace.',
   },
   {
     icon: CalendarClock,
-    title: 'Schedule Flexibility',
-    desc: 'Classes at convenient times matching your family schedule and child&apos;s comfort.',
+    title: 'A schedule that fits',
+    desc: 'Share the days and times that work for your family so availability can be considered from the start.',
   },
   {
     icon: IndianRupee,
-    title: 'Competitive Pricing',
-    desc: 'Transparent fees with exceptional value for premium quality tutoring services.',
+    title: 'Fees discussed upfront',
+    desc: 'Discuss the expected fee and lesson arrangement directly with us before you decide.',
   },
   {
     icon: BrainCircuit,
-    title: 'Deep Concept Mastery',
-    desc: 'Building strong foundations and genuine understanding instead of superficial memorization.',
+    title: 'Learn with understanding',
+    desc: 'Encourage students to understand how ideas connect, not just memorise an answer.',
   },
   {
     icon: ClipboardCheck,
-    title: 'Performance Tracking',
-    desc: 'Regular detailed assessments, progress reports and continuous performance monitoring.',
+    title: 'Progress conversations',
+    desc: 'Keep parents informed about lesson priorities and the topics the student is practising.',
   },
   {
     icon: Users,
-    title: 'Customized Learning Plans',
-    desc: 'Individualized curriculum designed around each student&apos;s strengths, weaknesses and goals.',
+    title: 'Lessons with a clear focus',
+    desc: 'Set practical lesson priorities around the student’s current coursework, questions and goals.',
   },
 ]
 
@@ -60,8 +60,8 @@ export function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Why Choose Us"
-          title="Why Families Choose Narendar Home Tuitions"
-          description="Expert tutors combined with proven teaching methodologies and comprehensive support for consistent academic excellence."
+          title="Thoughtful home tuition, built around your family"
+          description="A local enquiry, a clear conversation about your needs and a tutor option to consider—without a one-size-fits-all pitch."
           className="mx-auto"
         />
 

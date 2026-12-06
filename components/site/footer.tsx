@@ -13,12 +13,12 @@ const QUICK_LINKS = [
 ]
 
 const SERVICES = [
-  'Premium Home Tuition',
-  'Certified Private Tutors',
-  'Personalized One-to-One Sessions',
-  'Board Exam Coaching',
-  'Concept Clarity & Practice',
-  'Academic Excellence Programs',
+  'One-to-one home tuition',
+  'Subject-wise learning support',
+  'Schoolwork and concept practice',
+  'Board and exam preparation',
+  'Flexible lesson scheduling',
+  'Local tutor enquiries',
 ]
 
 const AREAS = [
@@ -46,7 +46,7 @@ export function Footer() {
               />
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-brand-foreground/75">
-              A home tuition service focused on Bollaram and nearby North West Hyderabad neighborhoods, helping families find thoughtful academic support near home.
+              Narendar Home Tuitions helps families in Bollaram and surrounding Hyderabad localities explore one-to-one support for school learning.
             </p>
             <p className="font-serif text-lg font-semibold text-gold">Learn Today, Lead Tomorrow</p>
           </div>

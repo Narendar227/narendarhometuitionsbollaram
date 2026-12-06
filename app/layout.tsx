@@ -20,11 +20,11 @@ const siteUrl = 'https://narendarhometuitions.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Narendar Home Tuitions Bollaram | Home Tutors in Bollaram, Hyderabad',
+    default: 'Narendar Home Tuitions | Home Tuition in Bollaram, Hyderabad',
     template: '%s | Narendar Home Tuitions Bollaram',
   },
   description:
-    'Narendar Home Tuitions Bollaram helps families enquire about one-to-one home tuition in Bollaram, Hyderabad for school classes, core subjects and CBSE, ICSE or State Board learning needs.',
+    'Find home tuition in Bollaram, Hyderabad. Narendar Home Tuitions helps families discuss one-to-one lessons, school subjects, class levels and local tutor availability.',
   keywords: [
     'home tuition Hyderabad',
     'home tutors Bollaram',
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: siteUrl,
     siteName: 'Narendar Home Tuitions',
-    title: 'Narendar Home Tuitions Bollaram | Home Tutors in Bollaram, Hyderabad',
+    title: 'Narendar Home Tuitions | Home Tuition in Bollaram, Hyderabad',
     description:
-      'Expert home tutors for school students in Bollaram and nearby North West Hyderabad neighborhoods. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
+      'Explore one-to-one home tuition options for school subjects in Bollaram and nearby Hyderabad neighborhoods. Share your learning needs and ask about local tutor availability.',
     images: [
       {
         url: '/images/narendar-logo.png',
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Narendar Home Tuitions Bollaram | Home Tutors in Bollaram, Hyderabad',
+    title: 'Narendar Home Tuitions | Home Tuition in Bollaram, Hyderabad',
     description:
-      'Home tuition enquiries for school students in Bollaram and nearby North West Hyderabad neighborhoods.',
+      'Ask about subject-wise home tuition for school students in Bollaram and nearby Hyderabad neighborhoods.',
     images: ['/images/narendar-logo.png'],
   },
   robots: {

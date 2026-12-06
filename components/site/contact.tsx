@@ -32,8 +32,8 @@ export function Contact() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Get in touch"
-          title="Get in Touch with Narendar Home Tuitions"
-          description="Looking for a home tutor in Bollaram, Miyapur or nearby North West Hyderabad? Share your child’s class, subjects and schedule so we can discuss suitable tutor options."
+          title="Tell us what support you’re looking for"
+          description="Send the student’s class, subject and locality. We’ll use your enquiry to discuss home tuition options and whether a tutor may be available."
           className="mx-auto"
         />
 
@@ -43,7 +43,7 @@ export function Contact() {
             <div className="rounded-3xl bg-brand p-8 text-brand-foreground shadow-xl shadow-brand/20">
               <h3 className="font-serif text-2xl font-semibold">Get in touch</h3>
               <p className="mt-2 text-sm text-brand-foreground/80">
-                We’re available all week to answer your questions.
+                Call or message us to talk through your tuition enquiry.
               </p>
 
               <ul className="mt-7 flex flex-col gap-5">
@@ -91,7 +91,7 @@ export function Contact() {
                   className="h-12 flex-1 gap-2 rounded-full bg-gold text-base font-semibold text-gold-foreground hover:bg-gold/90"
                 >
                   <Phone className="size-4" />
-                  Call Now
+                  Call Narendar
                 </Button>
                 <Button
                   render={<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" />}
@@ -115,7 +115,7 @@ export function Contact() {
                   </span>
                   <h3 className="font-serif text-2xl font-semibold text-brand">Thank you!</h3>
                   <p className="max-w-sm text-sm text-muted-foreground">
-                    Your details are ready in WhatsApp. If it didn’t open, please call us directly at{' '}
+                    Your message is ready in WhatsApp. Press Send to share it with us. If WhatsApp didn’t open, call us directly at{' '}
                     <a href={PHONE_TEL} className="font-semibold text-brand">
                       {PHONE_DISPLAY}
                     </a>
@@ -190,7 +190,7 @@ export function Contact() {
                       id="message"
                       name="message"
                       rows={4}
-                      placeholder="Tell us about your requirement and preferred timings"
+                      placeholder="                        Add any details that will help us understand your tuition needs"
                       className={`${fieldClass} resize-none`}
                     />
                   </div>
@@ -200,11 +200,11 @@ export function Contact() {
                     className="mt-2 h-13 gap-2 rounded-full bg-brand text-base font-semibold text-brand-foreground hover:bg-brand/90"
                   >
                     <Send className="size-4" />
-                    Get a Free Consultation
+                    Continue in WhatsApp
                   </Button>
                   <p className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
                     <Mail className="size-3.5" />
-                    We’ll respond within a few hours.
+                    Your message opens in WhatsApp so you can send it to us.
                   </p>
                 </form>
               )}

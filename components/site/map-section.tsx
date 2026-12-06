@@ -12,8 +12,8 @@ export function MapSection() {
                 <MapPin className="size-5" />
               </span>
               <div>
-                <p className="text-sm font-semibold text-brand">Find us near Bollaram, Hyderabad</p>
-                <p className="text-xs text-muted-foreground">Location: H84R+RJ Hyderabad, Telangana</p>
+                <p className="text-sm font-semibold text-brand">Our location in Bollaram</p>
+                <p className="text-xs text-muted-foreground">Bollaram, Hyderabad, Telangana</p>
               </div>
             </div>
             <a
@@ -22,7 +22,7 @@ export function MapSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-full border border-brand/20 bg-secondary px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-brand-foreground"
             >
-              View on Google Maps
+              Open location in Maps
               <ExternalLink className="size-4" />
             </a>
           </div>

@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { JoinTutorForm } from '@/components/site/join-tutor-form'
 
 export const metadata: Metadata = {
-  title: 'Join as Tutor',
+  title: 'Teach with Narendar Home Tuitions | Tutor Enquiry',
   description:
-    'Register as a home tutor with Narendar Home Tuitions Bollaram. Share your qualifications and experience to get matched with students near you.',
+    'Share your teaching subjects, qualifications, experience and preferred areas with Narendar Home Tuitions in Bollaram.'
 }
 
 export default function JoinTutorPage() {
@@ -14,8 +14,8 @@ export default function JoinTutorPage() {
     <PageShell>
       <PageHero
         eyebrow="Join as Tutor"
-        title="Become a home tutor with us"
-        description="Register your profile below. Our team will review your details and contact you if you are shortlisted for teaching opportunities."
+        title="Bring your teaching experience to local families"
+        description="Tell us about the subjects and classes you teach, your experience and the areas you can reach. We’ll review your details and get in touch if there’s a suitable opening."
         breadcrumbItems={[{ label: 'Join as Tutor' }]}
       />
       <section className="bg-secondary/40 py-16 lg:py-20">

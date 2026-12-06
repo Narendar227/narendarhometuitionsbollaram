@@ -26,10 +26,9 @@ export function Hero() {
         <div className="flex flex-col items-start gap-6">
           <ScrollReveal delay={80}>
             <h1 className="font-serif text-4xl font-semibold leading-[1.08] text-balance text-brand sm:text-5xl lg:text-6xl">
-              Narendar Home Tuitions{' '}
-              {' '}
+              Find a better fit for learning{' '}
               <span className="relative whitespace-nowrap text-brand">
-                Bollaram
+                at home
                 <span
                   className="absolute -bottom-1 left-0 h-3 w-full rounded-full bg-gold/40"
                   aria-hidden="true"
@@ -40,7 +39,7 @@ export function Hero() {
 
           <ScrollReveal delay={160}>
             <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-              Thoughtful one-to-one home tuition support for school students in Bollaram and nearby North West Hyderabad neighborhoods, with enquiries welcomed for core subjects and CBSE, ICSE and State Board learning needs.
+              A good lesson starts with the right conversation. Share the student’s class, subjects and goals, then explore one-to-one home tuition options in Bollaram and nearby neighborhoods.
             </p>
           </ScrollReveal>
 
@@ -50,7 +49,7 @@ export function Hero() {
               className="h-13 gap-2 rounded-full bg-brand px-7 text-base font-semibold text-brand-foreground shadow-lg shadow-brand/20 hover:bg-brand/90"
             >
               <UserPlus className="size-5" />
-              Join as Parent
+              Find a Home Tutor
             </Button>
             <Button
               render={<Link href="/join-tutor" />}
@@ -58,7 +57,7 @@ export function Hero() {
               className="h-13 gap-2 rounded-full border-brand/25 bg-background px-7 text-base font-semibold text-brand hover:bg-secondary"
             >
               <GraduationCap className="size-5" />
-              Join as Tutor
+              Teach with Us
             </Button>
           </ScrollReveal>
 
@@ -90,8 +89,8 @@ export function Hero() {
                 <CheckCircle2 className="size-6" />
               </span>
               <div>
-                <p className="text-sm font-bold text-brand">Verified Tutors</p>
-                <p className="text-xs text-muted-foreground">Background checked</p>
+                <p className="text-sm font-bold text-brand">Local tutors</p>
+                <p className="text-xs text-muted-foreground">Ask about availability</p>
               </div>
             </div>
 
@@ -100,8 +99,8 @@ export function Hero() {
                 <Star className="size-6 fill-current" />
               </span>
               <div>
-                <p className="text-sm font-bold text-brand">1:1 Support</p>
-                <p className="text-xs text-muted-foreground">Focused learning plans</p>
+                <p className="text-sm font-bold text-brand">One-to-one tuition</p>
+                <p className="text-xs text-muted-foreground">Support built around a student</p>
               </div>
             </div>
           </div>

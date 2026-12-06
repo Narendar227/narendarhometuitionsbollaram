@@ -34,17 +34,14 @@ export function About() {
           <SectionHeading
             align="left"
             eyebrow="About Us"
-            title="Transforming Education through Dedicated Home Tutoring"
+            title="A more personal way to learn at home"
           />
           <ScrollReveal delay={80} className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              Narendar Home Tuitions supports families looking for one-to-one home tuition in Bollaram, Hyderabad. We focus on thoughtful matching and quality learning through
-              one-to-one personalized learning with highly qualified and experienced tutors who understand
-              each student's unique learning style and academic needs.
+              At Narendar Home Tuitions, we help families in Bollaram and nearby areas explore one-to-one tuition that fits a student’s needs. We start by listening: which subjects need attention, what the student is working towards, and what kind of support feels right.
             </p>
             <p>
-              Our comprehensive approach combines structured curriculum, interactive teaching methods,
-              and regular performance assessments. Whether your child needs foundation building, board exam preparation, or help with a core subject, tutor recommendations are shaped around the learner&apos;s needs and the family&apos;s preferred schedule.
+              From steady practice in a core subject to preparation for an upcoming exam, the aim is to make learning clear and manageable. We use the details you share to discuss tutor availability, lesson priorities and a schedule that works for your family.
             </p>
           </ScrollReveal>
 

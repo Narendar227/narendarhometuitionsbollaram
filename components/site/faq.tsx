@@ -71,8 +71,8 @@ export function Faq() {
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="FAQ"
-          title="Frequently asked questions"
-          description="Everything you need to know about our home tuition services."
+          title="Helpful details before you enquire"
+          description="A quick guide to subjects, tutor availability and arranging home tuition around Bollaram."
           className="mx-auto"
         />
 

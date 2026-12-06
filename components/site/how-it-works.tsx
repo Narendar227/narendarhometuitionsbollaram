@@ -5,23 +5,23 @@ import { SectionHeading } from './section-heading'
 const STEPS = [
   {
     icon: PhoneCall,
-    title: 'Contact Us',
-    desc: 'Call or message us with your requirement and preferred timings.',
+    title: 'Tell us what you need',
+    desc: 'Send the student’s class, subjects, locality and ideal schedule.',
   },
   {
     icon: ClipboardList,
-    title: 'Understand Requirements',
-    desc: 'We understand the student’s class, subjects, board and learning goals.',
+    title: 'Discuss learning priorities',
+    desc: 'We’ll review the details with you and note what the student would like help with.',
   },
   {
     icon: UserCheck,
-    title: 'Assign the Best Tutor',
-    desc: 'We match you with the most suitable verified, experienced tutor.',
+    title: 'Explore a tutor match',
+    desc: 'We’ll discuss a tutor profile based on the subjects, schedule and area you shared.',
   },
   {
     icon: Rocket,
-    title: 'Start Home Tuition',
-    desc: 'Classes begin at your home with regular progress tracking.',
+    title: 'Plan the first lesson',
+    desc: 'Once you agree on the arrangements, plan sessions around the student’s learning needs.',
   },
 ]
 
@@ -35,10 +35,10 @@ export function HowItWorks() {
             How It Works
           </span>
           <h2 className="max-w-3xl font-serif text-3xl font-semibold leading-tight text-balance sm:text-4xl md:text-5xl">
-            Getting started is simple
+            A straightforward path to home tuition
           </h2>
           <p className="max-w-2xl text-base leading-relaxed text-pretty text-brand-foreground/80 sm:text-lg">
-            Four easy steps to bring an expert tutor home.
+            From your first enquiry to the first lesson, we’ll help you understand the next step.
           </p>
         </ScrollReveal>
 

@@ -72,7 +72,7 @@ export function JoinParentForm() {
         </span>
         <h2 className="font-serif text-2xl font-semibold text-brand">Thank you!</h2>
         <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-          Our team will contact you shortly to match you with a suitable tutor.
+          Your enquiry is ready in WhatsApp. Press Send to share it with us, and we’ll follow up to discuss tutor availability.
         </p>
         <Button
           render={<Link href="/" />}
@@ -108,7 +108,7 @@ export function JoinParentForm() {
         <Field label="Board" htmlFor="board">
           <select id="board" name="board" required defaultValue="" className={fieldClass}>
             <option value="" disabled>
-              Select board
+              Choose the student’s board
             </option>
             <option value="CBSE">CBSE</option>
             <option value="ICSE">ICSE</option>
@@ -122,7 +122,7 @@ export function JoinParentForm() {
         <Field label="Preferred Tutor" htmlFor="preferredTutor">
           <select id="preferredTutor" name="preferredTutor" required defaultValue="" className={fieldClass}>
             <option value="" disabled>
-              Select preference
+              Choose a preference
             </option>
             <option value="Male">Male</option>
             <option value="Female">Female</option>
@@ -151,7 +151,7 @@ export function JoinParentForm() {
         className="mt-6 h-13 w-full gap-2 rounded-full bg-brand text-base font-semibold text-brand-foreground hover:bg-brand/90 sm:w-auto sm:px-10"
       >
         <Send className="size-4" />
-        Submit
+        Continue in WhatsApp
       </Button>
     </form>
   )
