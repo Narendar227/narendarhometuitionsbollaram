@@ -41,7 +41,7 @@ export function SiteHeader() {
             <Image
               src="/images/narendar-logo.png"
               alt={`${BUSINESS_NAME} logo`}
-              width={96}
+              width={144}
               height={96}
               priority
               className="size-full object-contain"

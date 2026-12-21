@@ -1,12 +1,12 @@
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
-import { CalendarCheck, PhoneCall, Sparkles, UserCheck } from 'lucide-react'
+import { CalendarCheck, MessageCircle, Sparkles, UserCheck } from 'lucide-react'
 
 const steps = [
   {
-    icon: PhoneCall,
-    title: 'Contact Us',
-    text: 'Call or WhatsApp us with your child’s class, subjects and preferred timings.',
+    icon: MessageCircle,
+    title: 'Send your enquiry',
+    text: 'Share your child’s class, subjects and preferred timings on WhatsApp.'
   },
   {
     icon: UserCheck,

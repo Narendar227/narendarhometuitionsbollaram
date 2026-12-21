@@ -2,10 +2,10 @@
 
 import { useState, type FormEvent } from 'react'
 import Link from 'next/link'
-import { CheckCircle2, MessageCircle, Send } from 'lucide-react'
+import { CheckCircle2, Send } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
-const WHATSAPP_NUMBER = '916302267422'
+const WHATSAPP_NUMBER = '916304079622'
 const fieldClass =
   'w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground shadow-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-brand focus:ring-2 focus:ring-brand/20'
 
@@ -36,7 +36,6 @@ function Field({
 const FIELD_LABELS: Record<string, string> = {
   fullName: 'Full Name',
   mobile: 'Mobile Number',
-  email: 'Email',
   gender: 'Gender',
   qualification: 'Qualification',
   experience: 'Experience',
@@ -58,17 +57,24 @@ export function JoinTutorForm() {
       const form = e.currentTarget
       const data = new FormData(form)
 
-      const lines = ['*New Tutor Registration*', '']
+      const lines = [
+        'Hello Narendar Home Tuitions,',
+        '',
+        'I am interested in joining as a tutor.',
+        '',
+        'Tutor Details:',
+      ]
       for (const key of Object.keys(FIELD_LABELS)) {
         const value = (data.get(key) as string | null)?.trim()
         if (value) {
-          lines.push(`*${FIELD_LABELS[key]}:* ${value}`)
+          lines.push(`${FIELD_LABELS[key]}: ${value}`)
         }
       }
+      lines.push('', 'Thank you.')
 
       const message = encodeURIComponent(lines.join('\n'))
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
-      window.open(url, '_blank', 'noopener,noreferrer')
+      window.location.assign(url)
 
       setSubmitted(true)
       window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -111,9 +117,6 @@ export function JoinTutorForm() {
         <Field label="Mobile Number" htmlFor="mobile">
           <input id="mobile" name="mobile" type="tel" required placeholder="10-digit mobile number" className={fieldClass} />
         </Field>
-        <Field label="Email" htmlFor="email">
-          <input id="email" name="email" type="email" required placeholder="you@example.com" className={fieldClass} />
-        </Field>
         <Field label="Gender" htmlFor="gender">
           <select id="gender" name="gender" required defaultValue="" className={fieldClass}>
             <option value="" disabled>
@@ -150,17 +153,12 @@ export function JoinTutorForm() {
         </Field>
       </div>
 
-      <div className="mt-6 flex items-start gap-2 rounded-xl bg-secondary/60 px-4 py-3 text-xs text-muted-foreground">
-        <MessageCircle className="mt-0.5 size-4 shrink-0 text-brand" />
-        <span>Continue to WhatsApp to send your profile to our team. We’ll be in touch if a suitable teaching opportunity comes up.</span>
-      </div>
-
       <Button
         type="submit"
         className="mt-6 h-13 w-full gap-2 rounded-full bg-brand text-base font-semibold text-brand-foreground hover:bg-brand/90 sm:w-auto sm:px-10"
       >
         <Send className="size-4" />
-        Continue in WhatsApp
+        Submit via WhatsApp
       </Button>
     </form>
   )

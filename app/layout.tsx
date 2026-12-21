@@ -54,8 +54,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
+        width: 1536,
+        height: 1024,
         alt: 'Narendar Home Tuitions logo',
       },
     ],
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#0b2f78',
   width: 'device-width',
   initialScale: 1,
 }
@@ -88,7 +88,7 @@ const jsonLd = {
   name: 'Narendar Home Tuitions',
   image: `${siteUrl}/images/narendar-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Bollaram, Hyderabad, including nearby North West Hyderabad neighborhoods.',
